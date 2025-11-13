@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1200</width>
+    <height>700</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dashboard - ZONES VERTES</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QHBoxLayout" name="horizontalLayout">
+    <item>
+     <widget class="QFrame" name="leftMenu">
+      <property name="minimumSize">
+       <size>
+        <width>200</width>
+        <height>0</height>
+       </size>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: #004d40;</string>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayoutLeft">
+       <item>
+        <widget class="QPushButton" name="btnTotalZones">
+         <property name="text">
+          <string>Calculer total zones</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btnSuperficieTotale">
+         <property name="text">
+          <string>Calculer superficie totale</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btnPoubelles">
+         <property name="text">
+          <string>Gestion Poubelles</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <layout class="QVBoxLayout" name="verticalLayoutRight">
+      <item>
+       <layout class="QHBoxLayout" name="layoutTopInfo">
+        <item>
+         <widget class="QLabel" name="labelTotalZones">
+          <property name="text">
+           <string>Total Zones: 0</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="labelSuperficieTotale">
+          <property name="text">
+           <string>Superficie totale: 0 ha</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <layout class="QFormLayout" name="formLayout">
+        <item row="0" column="0">
+         <widget class="QLabel" name="labelIdZone">
+          <property name="text">
+           <string>ID Zone:</string>
+          </property>
+         </widget>
+        </item>
+        <item row="0" column="1">
+         <widget class="QLineEdit" name="lineIdZone"/>
+        </item>
+        <item row="1" column="0">
+         <widget class="QLabel" name="labelNom">
+          <property name="text">
+           <string>Nom:</string>
+          </property>
+         </widget>
+        </item>
+        <item row="1" column="1">
+         <widget class="QLineEdit" name="lineNom"/>
+        </item>
+        <item row="2" column="0">
+         <widget class="QLabel" name="labelType">
+          <property name="text">
+           <string>Type:</string>
+          </property>
+         </widget>
+        </item>
+        <item row="2" column="1">
+         <widget class="QLineEdit" name="lineType"/>
+        </item>
+        <item row="3" column="0">
+         <widget class="QLabel" name="labelSuperficie">
+          <property name="text">
+           <string>Superficie:</string>
+          </property>
+         </widget>
+        </item>
+        <item row="3" column="1">
+         <widget class="QLineEdit" name="lineSuperficie"/>
+        </item>
+        <item row="4" column="0">
+         <widget class="QLabel" name="labelLocalisation">
+          <property name="text">
+           <string>Localisation:</string>
+          </property>
+         </widget>
+        </item>
+        <item row="4" column="1">
+         <widget class="QLineEdit" name="lineLocalisation"/>
+        </item>
+        <item row="5" column="0">
+         <widget class="QLabel" name="labelResponsable">
+          <property name="text">
+           <string>Responsable:</string>
+          </property>
+         </widget>
+        </item>
+        <item row="5" column="1">
+         <widget class="QLineEdit" name="lineResponsable"/>
+        </item>
+        <item row="6" column="0">
+         <widget class="QLabel" name="labelEtat">
+          <property name="text">
+           <string>État:</string>
+          </property>
+         </widget>
+        </item>
+        <item row="6" column="1">
+         <widget class="QLineEdit" name="lineEtat"/>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <layout class="QHBoxLayout" name="layoutButtons">
+        <item>
+         <widget class="QPushButton" name="btnAjouter">
+          <property name="text">
+           <string>Ajouter</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="btnModifier">
+          <property name="text">
+           <string>Modifier</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="btnSupprimer">
+          <property name="text">
+           <string>Supprimer</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="btnActualiser">
+          <property name="text">
+           <string>Actualiser</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <widget class="QTableWidget" name="tableZones">
+        <column>
+         <property name="text">
+          <string>ID Zone</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Nom</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Type</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Superficie</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Localisation</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Responsable</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>État</string>
+         </property>
+        </column>
+       </widget>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
